@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORUMOK & Co.～コンサルティングサービス</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #000;
+            color: #fff;
+            padding: 40px 0;
+            text-align: center;
+            border-bottom: 2px solid #333;
+        }
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.2em;
+            color: #bbb;
+        }
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid #333;
+        }
+        section:last-child {
+            border-bottom: none;
+        }
+        h2 {
+            font-size: 2.5em;
+            color: #e0e0e0;
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #00bcd4; /* Accent color */
+            margin: 15px auto 0;
+        }
+        .service-grid, .faq-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .service-item, .faq-item {
+            background-color: #2a2a2a;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-item:hover, .faq-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+        }
+        .service-item h3, .faq-item h3 {
+            color: #00bcd4;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+        .service-item ul {
+            list-style: none;
+            padding: 0;
+        }
+        .service-item ul li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .service-item ul li::before {
+            content: '•';
+            color: #00bcd4;
+            position: absolute;
+            left: 0;
+        }
+        .about-us {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+        .about-us .text-content {
+            flex: 2;
+            min-width: 300px;
+        }
+        .about-us .consultant-info {
+            flex: 1;
+            min-width: 250px;
+            background-color: #2a2a2a;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        }
+        .about-us .consultant-info h3 {
+            color: #00bcd4;
+            margin-bottom: 10px;
+        }
+        .free-consultation {
+            background-color: #00bcd4;
+            color: #1a1a1a;
+            padding: 50px;
+            text-align: center;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+        .free-consultation h2 {
+            color: #1a1a1a;
+        }
+        .free-consultation h2::after {
+            background-color: #1a1a1a;
+        }
+        .free-consultation ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .free-consultation ul li {
+            background-color: #1a1a1a;
+            color: #00bcd4;
+            padding: 15px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .free-consultation p {
+            margin-top: 30px;
+            font-size: 1.1em;
+        }
+        .contact-info {
+            text-align: center;
+            margin-top: 50px;
+        }
+        .contact-info p {
+            margin-bottom: 10px;
+        }
+        footer {
+            background-color: #000;
+            color: #bbb;
+            text-align: center;
+            padding: 30px 0;
+            margin-top: 50px;
+            font-size: 0.9em;
+        }
+        footer a {
+            color: #00bcd4;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>ORUMOK & Co.～コンサルティングサービス</h1>
+            <p>お客様と向き合い ビジネスをつくる。</p>
+            <p>『ブランド価値』 × 『人のつながり』</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="services">
+            <div class="container">
+                <h2>Services ～事業内容～</h2>
+                <div class="service-grid">
+                    <div class="service-item">
+                        <h3>集客特化型のアプローチ</h3>
+                        <p>ビジネスをされている方の多くから、集客についてどのようにしたらよいか？と問われることがあります。みなさまは、いかがでしょうか？検索社会の中、自分のビジネスが埋もれてしまい発見されにくい。検索に対するアプローチが分からない。など悩みは様々。集客で大切なことは【仕組＝流れ】をつくることです。集客といえば、新規客の獲得だけではありません。リピートも含まれます。リピートが多いということは、お客様がみなさまの商品やサービスに『価値』を感じていることになります。『価値』が上がれば他との差別化を生み、価格を上げることも可能です。マーケティングを活用し、売上をアップさせる【仕組＝流れ】をつくってまいります。細かな仕掛けはありますが、集客特化型のアプローチを体験して頂ければ、みなさまのビジネスをブランド化させることができます。</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>従来に捕らわれない集客戦略</h3>
+                        <p><strong>こんなお悩みありませんか？</strong></p>
+                        <ul>
+                            <li>頑張っているけれど【集客】が今一つ上手く行かない。</li>
+                            <li>MEO対策が分からない。</li>
+                            <li>ホームページを見直しをしたい。</li>
+                            <li>【生涯顧客づくり】をして収益を安定したい。</li>
+                            <li>メニューの見直しをしたい。</li>
+                            <li>単価アップを行いたい。</li>
+                            <li>有料広告で集客効率を向上させたい。</li>
+                        </ul>
+                        <p><strong>解決策:</strong> 新たに自走できる集客戦略を手にいれる。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="consultation">
+            <div class="container">
+                <h2>Consultation & Diagnostics Top 5</h2>
+                <div class="service-grid">
+                    <div class="service-item">
+                        <h3>集客方法の見直しをしたい！</h3>
+                    </div>
+                    <div class="service-item">
+                        <h3>価格の見直し、新メニュー開発をしたい！</h3>
+                    </div>
+                    <div class="service-item">
+                        <h3>固定化率、リピート率を上げたい！</h3>
+                    </div>
+                    <div class="service-item">
+                        <h3>ＧＢＰ(ＭＥＯ)を活用したい！</h3>
+                    </div>
+                    <div class="service-item">
+                        <h3>ホームページを見直したい！</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-us">
+            <div class="container">
+                <h2>About Us</h2>
+                <div class="about-us">
+                    <div class="text-content">
+                        <h3>これからの時代 ブランド価値 ✕ 人のつながり</h3>
+                        <p>マーケティング、コンサルティング、メニュー開発、ＳＮＳ戦略など、実際の現場でクライアントと共に実績を積み、多くの経験をしてきました。そんな中、様々なデータと比較しても、ブランディングがしっかりと構築できている企業は大きく変革しており、ブランド戦略が個々の目標達成、業績の改善、労働環境の改善など劇的に向上させてます。どれだけSNSやAIなどが進歩しても、ビジネスは『人と人のつながり』です。激化する業界の中だからこそ、ユーザーの目線で繋がりを持ち、クライアントに寄り添い、競争をせずに『ブランド価値』✕『人のつながり』で、唯一無二の販売戦略を支援いたします。『パートナーシップを築き、ビジネスの成功に向けて共に歩んでいけると確信しています。』集客を柱として、クライアントの「こんなことをしたい」「ああしたい」「困った」などの想いを一緒に解決したい。一緒に成長し、共に喜びを分かち合いたいと思い、26年間で250件のクライアントに寄り添ったコンサルティング活動を行ってきました。サロンを中心に行っていたコンサルティングサービスは、現在、整体院、飲食店、仕業の他、商店街全体の活性化など、様々なロードサイドの小規模事業者さま向けに、多岐にわたりサービスを提供しております。商品やサービスに違いが少なくなった現代では、『ブランド価値』✕『人のつながり』で、『どこで買うか？』ではなく『あなたから買いたい！』とユーザーから思われるビジネスモデルが必要です。ご自身では当たり前となって 気付きにくい魅力や強みを客観的に引き出し、正しくユーザーにアピールすることが差別化となります。パートナーシップを築き、ビジネスの成功に向けて共に歩んでいきましょう。</p>
+                    </div>
+                    <div class="consultant-info">
+                        <h3>小室 秀治</h3>
+                        <p>経営コンサルタント</p>
+                        <p>エステサロン経営後バイアウト 現在はコンサルタントとして活躍</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="free-consultation">
+            <div class="container">
+                <h2>初回 30分 無料 診断・相談 実施中</h2>
+                <ul>
+                    <li>集客サイト診断</li>
+                    <li>MEO診断</li>
+                    <li>フリー相談</li>
+                </ul>
+                <p>お問合せ/お申込みされた方に 簡単にできる 集客の第一歩 【ＭＥＯチェックシート30】 をプレゼント！！</p>
+            </div>
+        </section>
+
+        <section id="business-content">
+            <div class="container">
+                <h2>Business Content ～事業内容～</h2>
+                <div class="service-grid">
+                    <div class="service-item"><h3>BRANDING ブランディング構築</h3></div>
+                    <div class="service-item"><h3>集客支援</h3></div>
+                    <div class="service-item"><h3>マーケティング支援</h3></div>
+                    <div class="service-item"><h3>ＧＢＰ MEO 支援</h3></div>
+                    <div class="service-item"><h3>ホームページ作成支援</h3></div>
+                    <div class="service-item"><h3>ＬＩＮＥ公式構築</h3></div>
+                    <div class="service-item"><h3>写真撮影支援</h3></div>
+                    <div class="service-item"><h3>広告運用支援</h3></div>
+                    <div class="service-item"><h3>ＳＮＳ戦略支援</h3></div>
+                    <div class="service-item"><h3>物販拡売支援</h3></div>
+                    <div class="service-item"><h3>ＬＴＶ向上支援</h3></div>
+                    <div class="service-item"><h3>ワークショップ イベントの支援</h3></div>
+                    <div class="service-item"><h3>スタッフ教育支援</h3></div>
+                    <div class="service-item"><h3>新規事業支援</h3></div>
+                    <div class="service-item"><h3>補助金申請支援</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq">
+            <div class="container">
+                <h2>FAQ</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h3>無料で30分の相談・診断が受けられるのですか？</h3>
+                        <p>はい。みなさまの「こんなことをしたい」「ああしたい」「困った」などの悩みを一緒に解決したい！と考えております。ビジネスに関してのご相談、診断はなんでも賜ります。</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>どのような方法で無料で30分の相談・診断は行なわれますか？</h3>
+                        <p>事前に日程を調整させて頂き、zoomを使って行っております。ご希望によっては、直接現地での対面相談会も行います。※ 実費交通費をご請求させていただく場合がございます。</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>すぐに結果が出るものでしょうか？</h3>
+                        <p>実際に行うプロジェクト内容によりますが、単価アップの改善や新メニュー開発などはすぐに成果が実感できると思います。ただし、現場の行動力次第で結果が変わることはあらかじめご了承ください。</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>クライアントの実績はどうですか？</h3>
+                        <p>26年間で250件以上のクライアントに携わってきました。多くの喜びの声、お褒めの言葉を頂戴しております。弊社の創業当時からお付き合いのある事業者様も複数いらっしゃいます。まずは、無料相談会で体感、実感してください。</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>継続的なコンサルティングサービスを受けることはできますか？</h3>
+                        <p>はい。状況に応じて選べる３つのプランをご用意しております。1,800円/日 からのご対応です。（税込）詳細資料をご希望の場合は、こちらよりお申込みください。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="container">
+                <h2>Contact</h2>
+                <div class="contact-info">
+                    <p>Email: imhide@office-komlab.com</p>
+                    <p>Company: ORUMOK ＆ Co.（オルモック）</p>
+                    <p>Office: ORUMOK & Co. Office</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 ORUMOK & Co. All rights reserved.</p>
+            <p>
+                <a href="#">特定商取引法に基づく表記</a>
+                <a href="#">プライバシーポリシー</a>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript for potential future interactivity
+        // For example, smooth scrolling for navigation links, or dynamic content loading.
+        document.addEventListener('DOMContentLoaded', () => {
+            console.log('ORUMOK LP loaded!');
+            // Example: Add a simple hover effect with JS if needed
+            const serviceItems = document.querySelectorAll('.service-item');
+            serviceItems.forEach(item => {
+                item.addEventListener('mouseenter', () => {
+                    item.style.backgroundColor = '#3a3a3a';
+                });
+                item.addEventListener('mouseleave', () => {
+                    item.style.backgroundColor = '#2a2a2a';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
